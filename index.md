@@ -5,6 +5,22 @@
 
 # NebraskaGO.org
 
+## Where to play GO in Nebraska
+</div>
+
+**Omaha and Bellevue GO Club meeting times and places**:
+[Meetup](https://www.meetup.com/omaha-go-igo-wei-qi-baduk-club/)
+
+**Omaha & Bellevue GO Clubs** – Jim Story, (402) 672-9075, jm9st96@gmail.com
+
+**Lincoln GO Club** – Levi Hagen, (402) 669-9844, or Isaac Remboldt, (785) 424-3066, isaacremboldt@gmail.com.
+
+For other GO clubs and GO players in the USA, check out:
+
+* [Baduk.club](http://www.baduk.club/)
+* [USGO.org Chapter Finder](https://www.usgo.org/content.aspx?page_id=225&club_id=454497&mt=None)
+
+
 ## GO – It’s more than a game.  It’s a game-changer.
 
 We promote GO, not only because it’s fun to play,
@@ -149,22 +165,6 @@ GO in and around Nebraska (even if you don’t know how to play GO).  Ask for an
 application form.
 
 For more info, contact: **Jim Story**, Council Chair, **jm9st96@gmail.com, (402) 672-9075**.
-
-<div style="text-align:center">
-## Where to play GO in Nebraska
-</div>
-
-**Omaha and Bellevue GO Club meeting times and places**:
-[Meetup](https://www.meetup.com/omaha-go-igo-wei-qi-baduk-club/)
-
-**Omaha & Bellevue GO Clubs** – Jim Story, (402) 672-9075, jm9st96@gmail.com
-
-**Lincoln GO Club** – Levi Hagen, (402) 669-9844, or Isaac Remboldt, (785) 424-3066, isaacremboldt@gmail.com.
-
-For other GO clubs and GO players in the USA, check out:
-
-* [Baduk.club](http://www.baduk.club/)
-* [USGO.org Chapter Finder](https://www.usgo.org/content.aspx?page_id=225&club_id=454497&mt=None)
 
 
 <div style="text-align:center">
