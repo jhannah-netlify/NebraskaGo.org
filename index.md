@@ -8,10 +8,11 @@
 ## Where to play GO in Nebraska
 </div>
 
-**Omaha and Bellevue GO Club meeting times and places**:
-[Meetup](https://www.meetup.com/omaha-go-igo-wei-qi-baduk-club/)
-
 **Omaha & Bellevue GO Clubs** – Jim Story, (402) 672-9075, jm9st96@gmail.com
+
+* Saturdays: 4 to 7 PM at Whole Foods. 
+* Wednesdays: 5:30 to 8 PM at various locations. Please text Jim for the exact location.
+* Third Monday of each month: 5:30 to 8 PM at new Bellevue Library. Please text Jim if you’re new to the Go club and are planning to come.
 
 **Lincoln GO Club** – Levi Hagen, (402) 669-9844, or Isaac Remboldt, (785) 424-3066, isaacremboldt@gmail.com.
 
